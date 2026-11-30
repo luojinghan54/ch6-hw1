@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "微软雅黑"，Arial,sans-serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f7f8f5;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+img {
+    width:100%;
+    display: block;
+}
+header {
+    background-color:#2d5a3d;
+    background-image: url(images/a0974ae183b6784755c7a6f551db5c99.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    padding: 14px 0;
+}
+.logo {
+    color: #fff;
+    font-size: 28px;
+    letter-spacing: 8px;
+}
+.menu {
+    margin-top: 8px;
+}
+.menu a {
+    display: inline-block;
+    color: #d7e8dc;
+    padding: 4px 22px;
+    font-size: 16px;
+}
+.menu a:hover {
+    color: #ffd75e;
+}
+.banner {
+    height: 420px;
+    padding-top: 150px;
+    text-align: center;
+    color: #fff;
+    background-image: url(images/b073b58b3fe56e07a4807432f3dcf05e.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.banner h2 {
+    font-size: 42px;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 6px rgba(0, 0,0, 0.5);
+}
+.banner p {
+    margin-top: 14px;
+    font-size: 18px;
+    text-shadow: 1px 1px 4px rgba(0, 0,0, 0.5);
+}
+.star {
+    width: 92%;
+    margin: 50px auto;
+    text-align: center;
+}
+.section-title {
+    font-size: 30px;
+    color: #2d5a3d;
+    letter-spacing: 4px;
+    margin-bottom: 36px;
+}
+.card {
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+    background-color: #fff;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0,0, 0.08);
+    padding-bottom: 16px;
+}
+.card:hover {
+    box-shadow: 0 8px 22px rgba(0, 0,0, 0.18);
+}
+.card img {
+    border-bottom: 1px solid #eee;
+}
+.card h3 {
+    margin: 14px 0 6px ;
+    font-size: 20px;
+    color: #2d5a3d;
+}
+.card p {
+    padding: 0 16px;
+    color: #666;
+    font-size: 14px;
+}
+ .card .price {
+    color: #e07b39;
+    font-size: 18px ;
+    font-weight: bold;
+}
+.story {
+    width: 92%;
+    margin: 50px auto;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 40px 0;
+    box-shadow: 0 2px 10px rgba(0, 0,0, 0.06);
+}
+.story img {
+    display: inline-block;
+    width: 45%;
+    vertical-align: middle;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+.story-text {
+    display: inline-block;
+    width: 48%;
+    vertical-align: middle;
+    padding: 0 20px;
+    box-sizing: border-box;
+    text-align: left;
+}
+.story-text h2 {
+    color: #2d5a3d;
+    margin-bottom: 14px;
+    font-size: 26px;
+}
+.story-text h3 {
+    color: #2d5a3d;
+    padding-top:150px;
+}
+.story-text p {
+    margin-bottom: 10px;
+    color: #555;
+} 
+.shop-table {
+    width: 92%;
+    margin: 0 auto 50px;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+.shop-table th,
+.shop-table td {
+    border: 1px solid #c8c0c0;
+    padding:12px 16px;
+    text-align: center;
+}
+.shop-table th {
+    background-color:#2d5a3d;
+    color: #fff;
+}
+.shop-table thead {
+    background-color: #2d5a3d;
+    color: #e2dada;
+}
+.shop-table tr:nth-child(3) {
+    background-color: #78d888;
+}
+.book {
+    width:92%;
+    margin: 0 auto 50px;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 36px 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0,0, 0.06);
+}
+.book h2 {
+    color: #2d5a3d;
+}
+.book-form input[type="text"],
+.book-form select,
+.book-form textarea {
+    width: 260px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.book-form input[type="submit"],
+.book-form input[type="reset"] {
+    width: 160px;
+    padding: 10px 0;
+    background-color: #2d5a3d;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 16px;
+    letter-spacing: 4px;
+}
+.footer {
+    background-color: #2d5a3d;
+    color: #fff;
+    text-align: center;
+    padding: 26px 0;
+    font-size: 14px;
+}
+
+

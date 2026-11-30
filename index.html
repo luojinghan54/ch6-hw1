@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<!-- === CodeNow 作业要求 ===
+从零开发「鲜菜园生鲜超市」网页，使用外部 CSS 完成页面美化，严格按照下面 6 条要求实现：
+
+1. 项目结构：新建项目文件夹，创建 `index.html`，单独新建 `style.css` 样式文件；在 HTML 中使用 `<link>` 标签外部引入 CSS，**禁止使用行内样式**。
+2. 商品卡片：页面中设计至少 6 款生鲜商品，每一款生鲜商品放在独立容器中，给容器设置 `class="card"`；使用类选择器 `.card` 实现卡片样式：浅色背景、1px 边框、`border-radius` 圆角、`padding` 内边距。
+3. 全局文字：设置页面正文全局样式，指定 `font-family` 字体、文字颜色 `color: #333`、行高 `line-height: 1.6`。
+4. 卡片悬浮效果：使用 `:hover` 伪类，实现鼠标移动到商品卡片上时，卡片出现 `box-shadow` 阴影效果，可加上过渡让变化更顺滑。
+5. 页头 header 背景：页面顶部 `<header>` 导航区域设置背景图片，样式必须包含 `background-size: cover`、`background-repeat: no-repeat`，同时设置背景居中。
+6. 运行验证：使用 VS Code 的 Live Server 插件打开网页预览，确认：CSS 全部生效、商品卡片布局整齐美观、鼠标悬浮卡片阴影正常显示。
+
+![5.4 作业：鲜菜园生鲜超市参考效果](https://cdn.xinzhengtuai.com/codenow/courses/java-camp/stage1/html-css-web/images/6027758a865a8571d899789b5d265c9703c71af6e73bf6a1cf32a83500a3bfd5.png)
+=== CodeNow 作业要求结束 === -->
+
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鲜菜园生鲜超市</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar" id="first-page">
+        <h1 class="logo">鲜菜园生鲜超市</h1>
+        <nav class="menu">
+            <a href="#first-page">首页</a>
+            <a href="#star">明星生鲜</a>
+            <a href="#story">品牌故事</a>
+            <a href="#information">门店信息</a>
+            <a href="#book">团购预定</a>
+        </nav>
+    </header>
+    <section class="banner">
+        <h2>新鲜直达，活力每一天</h2>
+        <p>精选当季果蔬，田间直采，社区安心配送</p>
+    </section>
+    <main class="star" id="star">
+        <h2 class="section-title">明星生鲜</h2>
+        <article class="card">
+            <img src="images/image.png" alt="奶油草莓">
+            <h3>奶油草莓</h3>
+            <p>果园直采，香甜多汁，当日到货</p>
+            <P class="price">¥22/盒</P>
+        </article>
+        <article class="card">
+            <img src="images/image copy.png" alt="新鲜西兰花">
+            <h3>新鲜西兰花</h3>
+            <p>绿色蔬菜，营养丰富，家常优选</p>
+            <p class="price">¥4.5/斤</p>
+        </article>
+        <article class="card">
+            <img src="images/image copy 8.png" alt="贝贝南瓜">
+            <h3>贝贝南瓜</h3>
+            <P>粉糯香甜，低卡饱腹，老少皆宜</P>
+            <P class="price">¥9.9/个</P>
+        </article>
+        <article class="card">
+            <img src="images/image copy 3.png" alt="农家土鸡蛋">
+            <h3>农家土鸡蛋</h3>
+            <p>散养土鸡，蛋黄绵密，营养健康</p>
+            <P class="price">¥18/30枚</P>
+        </article>
+        <article class="card">
+            <img src="images/image copy 4.png" alt="鲜榨果蔬汁">
+            <h3>鲜榨果蔬汁</h3>
+            <p>当日鲜榨，不添加糖,防腐剂</p>
+            <p class="price">¥16/瓶</p>
+        </article>
+        <article class="card">
+            <img src="images/image copy 5.png" alt="千禧圣女果">
+            <h3>千禧圣女果</h3>
+            <P>酸甜爆汁，可生吃可配菜</P>
+            <P class="price">¥7.9/斤</P>
+        </article>
+    </main>    
+     <section class="story" id="story">
+         <img src="images/image copy 6.png" alt="菜园">
+         <div class="story-text">
+            <h2>品牌故事</h2>
+            <h3>从田间直达货架</h3>
+            <p>鲜菜园创立于2022年，我们相信好好吃饭是认真生活的开始。我们和周边绿色种植基地长期合作，坚持不催熟，规范管控农残</p>
+            <P>每日清晨采摘，分拣，质检，以最快的速度配送到各个线下门店，每一批货品均可溯源，让大家买得安心，吃得放心</P>
+         </div>
+     </section>
+     <section class="information" id="information">
+        <h2 class="section-title">门店信息</h2>
+        <table class="shop-table"  board="1">
+             <thead>
+                <tr>
+                    <th colspan="4">线下门店与社区配送点</th>
+                </tr>
+             </thead>
+            <tr>
+                <th>城市</th>
+                <th>门店名称</th>
+                <th>详细地址</th>
+                <th>营业时间</th>
+            </tr>
+            <tr>
+                <td>南京</td>
+                <td>玄武汉王店</td>
+                <td>xxxxxx</td>
+                <td>07:00-20:00</td>
+            </tr>
+            <tr>
+                <td>合肥</td>
+                <td>包河万达店</td>
+                <td>xxxxxx</td>
+                <td>07:30-20:30</td>
+            </tr>
+            <tr>
+                <td>南京</td>
+                <td>建邺奥体店</td>
+                <td>xxxxxx</td>
+                <td>08:00-20；00</td>
+            </tr>
+        </table>
+     </section>
+     <section class="book" id="book">
+        <h2 class="section-title">团购预定</h2>
+        <form class="book-form" action="#" method="post">
+            <label for="username">联系人： </label>
+            <input type="text" id="username" name="username" placeholder="请输入真实姓名" required><br>
+            <label for="tel">联系电话：</label>
+            <input type="tel" id="tel" name="tel"  placeholder="请输入手机号码" pattern="1[3-9]\d{9}"><br>
+            <label>预定类型：</label>
+            <input type="checkbox" id="item" name="item" value="社区团购">
+            <label for="item">社区团购</label>
+            <input type="checkbox" id="item" name="item" value="企业团餐">
+            <label for="item">企业团餐</label><br>
+            <label for="area">配送区域：</label>
+            <select id="area" name="area" placeholder="请选择区域">
+                <option value="1">南京</option>
+                <option value="2">合肥</option>
+            </select>
+            <br>
+            <label for="msg">团购需求备注：</label>
+            <textarea id="msg" name="msg" rows="4" cols="30" placeholder="写下你的需求"></textarea><br>
+            <input type="submit" value="提交预定">
+            <input type="reset" value="重新填写">
+     </section>
+     <footer class="footer">
+        <p>©2026鲜菜园生鲜超市官网|服务热线：400-123-4567</p>
+     </footer>
+</body>
+</html>
